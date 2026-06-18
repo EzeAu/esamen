@@ -1,4 +1,9 @@
 package ar.edu.grupo10
 
-class ReporteDistancia {
-}
+import java.time.YearMonth
+
+class ReporteDistancia(
+    val cliente: Cliente,
+    val mes: YearMonth,
+    val distanciaKm: Double
+)

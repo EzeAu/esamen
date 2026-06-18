@@ -1,4 +1,9 @@
 package ar.edu.grupo10
 
-class ViajeRealizado {
-}
+import java.time.LocalDate
+
+class ViajeRealizado(
+    val fecha: LocalDate,
+    val distanciaKm: Double,
+    val costo: Double
+)
